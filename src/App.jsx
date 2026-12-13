@@ -1,6 +1,7 @@
 import React from "react";
 import { createRoot } from "react-dom/client";
-import Pizza from "./Pizza";
+// import Pizza from "./Pizza";
+import Order from "./Order";
 // Vanilla React Components
 
 /*
@@ -24,11 +25,12 @@ const App = () => {
   return (
     <div>
       <h1>Padre Miguel's - Order Now</h1>
-      <Pizza name="Pepperoni" description="pep, cheese" />
-      <Pizza name="Hawaiian" description="ham, pineapple" />
-      <Pizza name="Cheese Burger" description="beef, creamcheese" />
-      <Pizza name="Americano" description="french fries, hotdogs" />
-      <Pizza name="All Cheese" description="cheese, more cheese" />
+      <Order />
+      {/* <Pizza
+        name="Pepperoni"
+        description="pep, cheese"
+        image={"/public/pizzas/pepperoni.webp"}
+      />*/}
     </div>
   );
 };
