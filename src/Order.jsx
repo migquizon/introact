@@ -16,7 +16,6 @@ export default function Order() {
             <label htmlFor="pizza type">Pizza Type</label>
             <select
               onChange={(e) => setPizzaType(e.target.value)}
-
               name="pizza-type"
               value={pizzaType}
               id=""
@@ -26,7 +25,7 @@ export default function Order() {
               <option value="big_meat">The Big Meat Pizza</option>
             </select>
           </div>
-          <div>
+          <div onChange={(e) => setPizzaSize(e.target.value)}>
             <label htmlFor="pizza-size">Pizza Size</label>
             <div>
               <span>
@@ -36,6 +35,7 @@ export default function Order() {
                   name="pizza-size"
                   value="S"
                   id="pizza-s"
+                  onChange={(e) => setPizzaSize(e.target.value)}
                 />
                 <label htmlFor="pizza-s">Small</label>
               </span>
@@ -46,6 +46,7 @@ export default function Order() {
                   name="pizza-size"
                   value="M"
                   id="pizza-m"
+                  onChange={(e) => setPizzaSize(e.target.value)}
                 />
                 <label htmlFor="pizza-m">Medium</label>
               </span>
@@ -56,8 +57,9 @@ export default function Order() {
                   name="pizza-size"
                   value="L"
                   id="pizza-l"
+                  onChange={(e) => setPizzaSize(e.target.value)}
                 />
-                <label htmlFor="pizza-s">Large</label>
+                <label htmlFor="pizza-l">Large</label>
               </span>
             </div>
           </div>
