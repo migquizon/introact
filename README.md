@@ -13,3 +13,7 @@ This repository contains the files and source code for the course Complete Intro
   - state values could be mixed up between different hook calls if called conditionally
 - Two-way data binding is explicit state management in React. Needs state setters from a hook useState.
 - useState - returns an array with the current state value and a function that state.
+- useEffect - allows you to say "render this component first, then do something (effect)"
+  - render the ui, then make an API request to intialize list of pizzas
+  - actions outside the normal render cycle
+  - expects callback to either return undefined or clean up function, or use an outside async function then call it.
