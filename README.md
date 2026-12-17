@@ -17,3 +17,4 @@ This repository contains the files and source code for the course Complete Intro
   - render the ui, then make an API request to intialize list of pizzas
   - actions outside the normal render cycle
   - expects callback to either return undefined or clean up function, or use an outside async function then call it.
+- Key prop helps to identify which items have changed, added, removed. It's like tracking device for React, to efficiently update the DOM.
