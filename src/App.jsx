@@ -1,6 +1,7 @@
 import { StrictMode } from "react";
 import React from "react";
 import { createRoot } from "react-dom/client";
+import PizzaOfTheDay from "./PizzaOfTheDay";
 // import Pizza from "./Pizza";
 import Order from "./Order";
 // Vanilla React Components
@@ -26,13 +27,9 @@ const App = () => {
   return (
     <StrictMode>
       <div>
-        <h1>Padre Miguel's - Order Now</h1>
+        <h1 className="logo">Padre Miguel's - Order Now</h1>
         <Order />
-        {/* <Pizza
-        name="Pepperoni"
-        description="pep, cheese"
-        image={"/public/pizzas/pepperoni.webp"}
-      />*/}
+        <PizzaOfTheDay />
       </div>
     </StrictMode>
   );
