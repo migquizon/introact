@@ -18,3 +18,10 @@ This repository contains the files and source code for the course Complete Intro
   - actions outside the normal render cycle
   - expects callback to either return undefined or clean up function, or use an outside async function then call it.
 - Key prop helps to identify which items have changed, added, removed. It's like tracking device for React, to efficiently update the DOM.
+- Key concept of data flow in React components, one-way data flow, from parent to child, cannot directly modified by child components
+- Context is a way to pass data through the component tree without passing props manually at every level
+  - appropriately used in App level state that affects multiple components across the entire application
+  - user authentication, theme settings
+  - use sparingly, causing data flow less explicit
+  - prop drilling is preferred
+  - hook this into the fiber to consume context values
