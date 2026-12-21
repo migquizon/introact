@@ -3,7 +3,6 @@ import { createLazyFileRoute } from "@tanstack/react-router";
 import Pizza from "../Pizza";
 import Cart from "../Cart";
 import { CartContext } from "../contexts";
-import { ViewTransition } from "react";
 
 export const Route = createLazyFileRoute("/order")({
   component: Order,
