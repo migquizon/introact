@@ -1,10 +1,11 @@
-import { defineWorkspace } from "vitest/config";
+import { playwright } from "@vitest/browser-playwright";
+import { defineConfig } from "vitest/config";
 
-export default defineWorkspace([
+export default defineConfig([
   {
     extends: "./vite.config.js",
     test: {
-      include: ["**/*.node.test.{js, jsx}"],
+      include: ["**/*.node.test.{js,jsx}"],
       name: "happy-dom",
       environment: "happy-dom",
     },
@@ -16,9 +17,8 @@ export default defineWorkspace([
       include: ["**/*.browser.test.{js,jsx}"],
       name: "browser",
       browser: {
-        provider: "playwright",
-        enabled: true,
-        instances: [{ browser: "firefox" }],
+        provider: playwright(),
+        instances: [{ browser: "firefox" }], // you can use chromium or webkit here too
       },
     },
   },
