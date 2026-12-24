@@ -7,9 +7,11 @@
     "build": "vite build",
     "dev": "vite",
     "preview": "vite preview",
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "vitest",
     "lint": "eslint",
-    "format": "prettier --write \"src/**/*.{js,jsx,css}\""
+    "format": "prettier --write \"src/**/*.{js,jsx,css}\"",
+    "coverage": "vitest --coverage",
+    "test:ui": "vitest --ui"
   },
   "repository": {
     "type": "git",
@@ -26,13 +28,22 @@
     "@tanstack/react-query-devtools": "^5.108.9",
     "@tanstack/router-devtools": "^1.65.0",
     "@tanstack/router-plugin": "^1.65.0",
+    "@testing-library/react": "^16.3.3",
     "@vitejs/plugin-react": "^6.3.1",
+    "@vitest/browser": "^5.1.2",
+    "@vitest/coverage-v8": "^5.1.2",
+    "@vitest/ui": "^5.1.2",
     "eslint": "^9.9.1",
     "eslint-config-prettier": "^9.1.0",
     "eslint-plugin-react": "^7.37.1",
     "globals": "^15.9.0",
+    "happy-dom": "^21.0.4",
+    "playwright": "^1.66.1",
     "prettier": "^3.10.2",
-    "vite": "^8.4.2"
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2",
+    "vitest-browser-react": "^2.3.0",
+    "vitest-fetch-mock": "^0.4.5"
   },
   "dependencies": {
     "@tanstack/react-query": "^5.108.9",
